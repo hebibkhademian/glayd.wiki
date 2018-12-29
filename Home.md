@@ -3,4 +3,4 @@ Welcome to the glayd wiki!
 گلایدر با طرح جدید با یک تیم واعضای خانوادگی و فامیلی فعالیت میکند
 * Mahmood
 * mohamad
-* sakinh
+* sakin
