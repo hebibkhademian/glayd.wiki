@@ -4,3 +4,8 @@ Welcome to the glayd wiki!
 * Mahmood
 * mohamad
 * sakin
+
+***
+Glayd
+
+***
