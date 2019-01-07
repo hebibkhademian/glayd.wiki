@@ -6,6 +6,6 @@ Welcome to the glayd wiki!
 * sakin
 
 ***
-Glayd
+ ## Glayd
 
 ***
